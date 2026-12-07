@@ -6,7 +6,7 @@ export const site = {
   tagline: 'Your partner in livelihood & financial freedom',
   email: 'victoranchoriz@gmail.com',
   phone: '0927 524 0522',
-  address: 'B9 L21 Red Palm Street, La Joya Paseo de Sta Rosa, Sta. Rosa City, Laguna',
+  address: 'B9 L51 Red Palm Street, La Joya de Sta Rosa Village, Barangay Dila, Sta. Rosa City, Laguna',
 };
 
 export const nav = [
@@ -85,7 +85,7 @@ export const selectedCompanies: SelectedCompany[] = [
   { id: 10, name: 'Victory Global', commission: 27000, currency: 'PHP' },
   { id: 11, name: 'AI_Connect', commission: 10000, currency: 'PHP' },
   { id: 12, name: 'UC Dropshipping', commission: 12000, currency: 'PHP' },
-  { id: 13, name: 'KayaKo', commission: 15000, currency: 'PHP' },
+  { id: 13, name: 'KayaMo', commission: 15000, currency: 'PHP' },
   { id: 14, name: 'Oxy-Golden', commission: 31500, currency: 'PHP' },
 ];
 
@@ -109,11 +109,11 @@ export const unlockSequence = rewardCycles
 export const faqs = [
   {
     q: 'What is the Ultimate Livelihood 5 x 5 Plan?',
-    a: 'Under Ultimate Livelihood, the main company, each Complete Cycle requires both product selling and referring 5 good individuals. Each good referral earns P700. Completing both conditions qualifies you for the pre-selected companies’ commission rewards for that cycle.',
+    a: 'Under Ultimate Livelihood, the main company, each Complete Cycle requires both product selling and referring 5 good individuals. Each good referral earns P700.00. Completing both conditions qualifies you for the pre-selected companies’ commission rewards for that cycle.',
   },
   {
     q: 'How much is the entry fee and what do I get?',
-    a: 'The entry fee is P5,000. In exchange, you receive Dishwashing Liquid worth P9,000 (at S.R.P. of P150 per liter) that you can sell for profit.',
+    a: 'The entry fee is P5,000.00. In exchange, you receive Dishwashing Liquid worth P9,000.00 (at S.R.P. of P150.00 per liter) that you can sell for profit.',
   },
   {
     q: 'What do I receive after a Complete Cycle?',
@@ -125,7 +125,7 @@ export const faqs = [
   },
   {
     q: 'Who are the 14 pre-selected companies?',
-    a: 'The 14 pre-selected companies under Ultimate Livelihood are LiveGood, ClickNamics, Lean & Green, Dragon\'s Project, Elite Empire, G-Force Comm., NexGenix Elite, First Class Int\'l., Ascendra Int\'l., Victory Global, AI_Connect, UC Dropshipping, KayaKo, and Oxy-Golden.',
+    a: 'The 14 pre-selected companies under Ultimate Livelihood are LiveGood, ClickNamics, Lean & Green, Dragon\'s Project, Elite Empire, G-Force Comm., NexGenix Elite, First Class Int\'l., Ascendra Int\'l., Victory Global, AI_Connect, UC Dropshipping, KayaMo, and Oxy-Golden.',
   },
   {
     q: 'What happens after I complete a cycle?',
@@ -141,6 +141,6 @@ export const faqs = [
   },
   {
     q: 'What is the difference between S.R.P. and Distributor Price?',
-    a: 'Members buy at the Distributor Price of P100 per liter and sell at the Suggested Retail Price of P150 per liter — that is P50 profit for every liter sold.',
+    a: 'Members buy at the Distributor Price of P100.00 per liter and sell at the Suggested Retail Price of P150.00 per liter — that is P50.00 profit for every liter sold.',
   },
 ];

@@ -89,9 +89,9 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site);
 
       // Count-up numbers
       const countUp = (el: HTMLElement) => {
-        const m = el.textContent?.trim().match(/^(\D*)([\d,]+)(\D*)$/);
+        const m = el.textContent?.trim().match(/^(\D*)([\d,]+)(\.\d+)?(\D*)$/);
         if (!m || reduceMotion) return;
-        const [, pre, num, post] = m;
+        const [, pre, num, dec = '', post] = m;
         const target = parseInt(num.replace(/,/g, ''), 10);
         const useComma = num.includes(',');
         const dur = 1400;
@@ -99,7 +99,7 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site);
         const step = (t: number) => {
           const k = Math.min((t - start) / dur, 1);
           const v = Math.round(target * (1 - Math.pow(1 - k, 3)));
-          el.textContent = pre + (useComma ? v.toLocaleString('en-US') : String(v)) + post;
+          el.textContent = pre + (useComma ? v.toLocaleString('en-US') : String(v)) + dec + post;
           if (k < 1) requestAnimationFrame(step);
         };
         requestAnimationFrame(step);

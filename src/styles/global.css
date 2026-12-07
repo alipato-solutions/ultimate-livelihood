@@ -233,7 +233,7 @@ h3 { font-size: 20px; font-weight: 700; }
   background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.1);
 }
 .reward .amt {
-  min-width: 110px; font-size: 24px; font-weight: 800; color: var(--lime); line-height: 1.1;
+  min-width: 148px; font-size: 22px; font-weight: 800; color: var(--lime); line-height: 1.15; white-space: nowrap;
 }
 .reward h4 { font-size: 16px; margin-bottom: 2px; }
 .reward p { font-size: 14px; color: rgba(255,255,255,.7); }
@@ -288,10 +288,10 @@ h3 { font-size: 20px; font-weight: 700; }
 .pkg-card .tag { display: inline-block; background: var(--lime); color: var(--green-900); padding: 5px 14px; border-radius: 999px; font-size: 12px; font-weight: 700; margin-bottom: 20px; }
 .pkg-card h3 { font-size: 26px; margin-bottom: 10px; }
 .pkg-price { display: flex; align-items: center; gap: 22px; margin: 26px 0; flex-wrap: wrap; }
-.pkg-price .pay strong { font-size: 54px; font-weight: 800; color: var(--lime); line-height: 1; }
+.pkg-price .pay strong { font-size: 46px; font-weight: 800; color: var(--lime); line-height: 1; }
 .pkg-price small { display: block; font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: rgba(255,255,255,.6); margin-bottom: 6px; }
 .pkg-price .swap { font-size: 28px; color: rgba(255,255,255,.4); }
-.pkg-price .get strong { font-size: 40px; font-weight: 800; line-height: 1; }
+.pkg-price .get strong { font-size: 36px; font-weight: 800; line-height: 1; }
 .checklist { display: grid; gap: 12px; margin-bottom: 32px; position: relative; z-index: 1; }
 .checklist li { display: flex; gap: 12px; align-items: flex-start; font-size: 15px; color: rgba(255,255,255,.85); }
 .checklist li::before {
